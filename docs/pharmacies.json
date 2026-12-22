@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T12:05:35.356977+00:00",
+  "updatedAt": "2026-12-22T14:05:33.129976+00:00",
   "pharmacies": [
     {
       "nombre": "Spicoli",
@@ -126,7 +126,7 @@
       "nombre": "Tello",
       "direccion": "66 E/121 Y 122 nro 176",
       "zona": "La Plata",
-      "telefono": "4820550",
+      "telefono": "2213032233",
       "geo": {
         "lat": "-34.91271",
         "long": "-57.91997"
